@@ -6,3 +6,4 @@
 4. [Issue 6130](https://github.com/filecoin-project/lotus/issues/6130): Waste space in lotus Home. 
 5. [Issue 5235](https://github.com/filecoin-project/lotus/issues/5235): MinerGetBaseInfo should return corresponding info even when current power is 0 instead of null
 6. [Issue 4437](https://github.com/filecoin-project/lotus/issues/4437): lotus-miner retrieval-deals list NOT WORKING
+7. [Issue 6191](https://github.com/filecoin-project/lotus/issues/6191): [BUG] Sector spinning on GetTicket/PreCommit1 causing kvlog to grow huge
