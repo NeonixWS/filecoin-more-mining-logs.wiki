@@ -2,4 +2,4 @@
 
 1. [Issue 5952](https://github.com/filecoin-project/lotus/issues/5952) [PR 6047](https://github.com/filecoin-project/lotus/pull/6047) [Deal Making Issue] deal rejected: proposed provider collateral above maximum
 2. [Issue 6013](https://github.com/filecoin-project/lotus/issues/6013) [PR 6041](https://github.com/filecoin-project/lotus/pull/6041) [storagefsm: Fix batch deal packing behavior] Batch published deals do not get packed into sectors as expected
-3. Bug3
+3. [Issue 5722](https://github.com/filecoin-project/lotus/issues/5722): `WARN    net/identify    go-log@v1.0.4/log.go:175    error reading identify message: stream reset`
